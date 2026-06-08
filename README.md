@@ -4,19 +4,31 @@ This code reserved for my exercise, feel free to use it
 Muhammad Ridwan Kurniawan 24106050043
 
 Feature:
+
 1-a. Sort the matrix row-wise
+
 1-b. Sort the matrix column-wise
+
 2-a. Rotate Matrix Clockwise by 1
+
 2-b. Rotate Matrix Counter-Clockwise by 1
+
 2-c. Rotate a matrix by 90
+
 2-d. Rotate a matrix by 180
+
 3-a. Row-wise traversal of matrix
+
 3-b. Column-wise traversal of matrix
+
 4. Print matrix in spiral form
+
 5. Transpose matrix
+
 6. Quit
 
 AI for generating code: Gemini PRO
+
 AI for debugging: Gemini PRO
 
 Prompt:
