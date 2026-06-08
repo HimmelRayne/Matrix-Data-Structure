@@ -3,6 +3,8 @@ This code reserved for my exercise, feel free to use it
 
 Muhammad Ridwan Kurniawan 24106050043
 
+Link Video: https://youtu.be/Jw0K5Hf0GzY
+
 Feature:
 
 1-a. Sort the matrix row-wise
